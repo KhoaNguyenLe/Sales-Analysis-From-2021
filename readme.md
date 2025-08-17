@@ -48,9 +48,10 @@ Connects to `sales.sqlite` and provides methods to query sales information.
 
 ---
 
-## 📦 Installation / Setup
+## Installation / Setup
 
 1. Make sure Python 3.x is installed:  
 ```bash
 
 python --version
+
