@@ -5,7 +5,7 @@ It can calculate department totals, sales over date ranges, and identify top buy
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 - **sales_analysis.py** → Contains the `Search` class for querying sales data  
 - **sales.sqlite** → SQLite database with tables:
@@ -52,4 +52,5 @@ Connects to `sales.sqlite` and provides methods to query sales information.
 
 1. Make sure Python 3.x is installed:  
 ```bash
+
 python --version
